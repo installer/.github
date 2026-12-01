@@ -21,31 +21,43 @@
 <tr><th>macOS</th></tr>
 <tr>
 <td>
+<img width="2000" height="0">
+
+<div align="center">
 
 ```sh
 curl -fsSL https://installer.dev/installer/demo/macos | sh
 ```
 
+</div>
 </td>
 </tr>
 <tr><th>Windows</th></tr>
 <tr>
 <td>
+<img width="2000" height="0">
+
+<div align="center">
 
 ```powershell
 irm https://installer.dev/installer/demo/windows | iex
 ```
 
+</div>
 </td>
 </tr>
 <tr><th>Linux</th></tr>
 <tr>
 <td>
+<img width="2000" height="0">
+
+<div align="center">
 
 ```sh
 curl -fsSL https://installer.dev/installer/demo/linux | sh
 ```
 
+</div>
 </td>
 </tr>
 </table>
