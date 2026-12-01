@@ -1,27 +1,52 @@
-<h1 align="center">GitHub Project Installer | INSTL</h1>
-<p align="center">
+<div align="center">
 
-<a style="text-decoration: none" href="https://instl.sh/stats">
-<img src="https://img.shields.io/endpoint?url=https://instl.sh/api/v1/badge/shields.io/stats/total&style=for-the-badge" alt="Handled installations">
-</a>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://assets.mjw.dev/project/installer/banner/banner-framed-dark.png"><img src="https://assets.mjw.dev/project/installer/banner/banner-framed-light.png" alt="installer: install any GitHub release with one command" width="100%"></picture></p>
+
+<p>
+<a href="https://installer.dev/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/installer/installer/main/assets/button-docs-dark.svg"><img src="https://raw.githubusercontent.com/installer/installer/main/assets/button-docs-light.svg" alt="Documentation" height="40"></picture></a>&nbsp;
+<a href="https://installer.dev/stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/installer/installer/main/assets/button-stats-dark.svg"><img src="https://raw.githubusercontent.com/installer/installer/main/assets/button-stats-light.svg" alt="Install stats" height="40"></picture></a>
+</p>
+
+<a href="https://installer.dev/stats"><img src="https://installer.dev/badge.svg?style=for-the-badge&labelColor=161b22&label=installs%20handled" alt="Total installs" width="260"></a>
+
+</div>
 
 <br>
 
-<a style="text-decoration: none" href="https://github.com/installer/installer/stargazers">
-<img src="https://img.shields.io/github/stars/installer/installer.svg?style=flat-square" alt="Stars">
-</a>
+<div align="center">
 
-<a style="text-decoration: none" href="https://opensource.org/licenses/MIT">
-<img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="License: MIT">
-</a>
+[installer.dev](https://installer.dev) installs the latest release of any GitHub repository with one command. Try it out with the [demo](https://github.com/installer/demo):
 
-<a style="text-decoration: none" href="https://hub.docker.com/r/marvinjwendt/instl">
-<img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/marvinjwendt/instl?style=flat-square">
-</a>
+<table>
+<tr><th>macOS</th></tr>
+<tr>
+<td>
 
-</p>
-<p align="center">Instl is a install script generator that can handle most GitHub projects with a single command!</p>
+```sh
+curl -fsSL https://installer.dev/installer/demo/macos | sh
+```
 
-<p align="center">
-<img width="750" src="https://raw.githubusercontent.com/installer/instl/main/demo.gif" alt="Instl Demo">
-</p>
+</td>
+</tr>
+<tr><th>Windows</th></tr>
+<tr>
+<td>
+
+```powershell
+irm https://installer.dev/installer/demo/windows | iex
+```
+
+</td>
+</tr>
+<tr><th>Linux</th></tr>
+<tr>
+<td>
+
+```sh
+curl -fsSL https://installer.dev/installer/demo/linux | sh
+```
+
+</td>
+</tr>
+</table>
+</div>
