@@ -18,7 +18,7 @@
 [installer.dev](https://installer.dev) installs the latest release of any GitHub repository with one command. Try it out with the [demo](https://github.com/installer/demo):
 
 <table>
-<tr><th>macOS</th></tr>
+<tr><th>macOS &amp; Linux</th></tr>
 <tr>
 <td>
 <img width="2000" height="0">
@@ -26,7 +26,7 @@
 <div align="center">
 
 ```sh
-curl -fsSL https://installer.dev/installer/demo/macos | sh
+curl -fsSL https://installer.dev/installer/demo/install.sh | sh
 ```
 
 </div>
@@ -40,21 +40,7 @@ curl -fsSL https://installer.dev/installer/demo/macos | sh
 <div align="center">
 
 ```powershell
-irm https://installer.dev/installer/demo/windows | iex
-```
-
-</div>
-</td>
-</tr>
-<tr><th>Linux</th></tr>
-<tr>
-<td>
-<img width="2000" height="0">
-
-<div align="center">
-
-```sh
-curl -fsSL https://installer.dev/installer/demo/linux | sh
+irm https://installer.dev/installer/demo/install.ps1 | iex
 ```
 
 </div>
